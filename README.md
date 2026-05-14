@@ -1,7 +1,7 @@
 # SpaceGame
 
 Tastenbelegungen:
-Bewegung mit Pfeiltasten
+Bewegung mit Pfeiltasten,
 Pausieren mit Leertaste
 
 Viel spaß :)
